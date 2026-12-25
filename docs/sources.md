@@ -15,3 +15,14 @@
 - 生物学的マウスID `ENSMUSG00000042390` は上記のNCBI Gene（229542）とMGI:2443225に対応。元アーカイブにマウス固有IDが直接記録されているとは主張しない。
 - 設定で両IDを区別し、全3ZIPのSHA-256を固定。HPA公式説明: https://www.proteinatlas.org/humanproteome/brain/data
 - HPA利用条件: https://www.proteinatlas.org/about/licence — GTEx等の第三者条件にも留意し、ZIPや派生結果の公開は別途確認する。
+
+## STEP02 BrainSpan snapshot
+- Official source: https://www.brainspan.org/static/download.html
+- Gencode v10 gene-level RNA-seq: https://www.brainspan.org/api/v2/well_known_file_download/267666525
+- Archive readme confirms gene-level RPKM. 52,376 gene rows × 524 tissue samples;
+  42 donors, 26 original structures, 31 reported ages. First expression matrix
+  column is a 1-based row number, not an expression value. Metadata order
+  and index are checked. GATAD2B row 8523, internal gene_id 36732,
+  ENSG00000143614, Entrez 57459.
+- Data terms: https://alleninstitute.org/legal/terms-of-use/ ; review source
+  permissions and citations before redistributing data or derivative outputs.
