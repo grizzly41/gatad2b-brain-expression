@@ -1,0 +1,16 @@
+name: Synthetic regression tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  unittest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: mamba-org/setup-micromamba@v3
+        with:
+          environment-file: environment.yml
+          init-shell: bash
+      - name: Run synthetic tests
+        shell: bash -el {0}
+        run: python -m unittest discover -s tests -v

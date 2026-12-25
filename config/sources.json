@@ -1,0 +1,41 @@
+[
+  {
+    "id": "human_hpa",
+    "species": "Homo sapiens",
+    "gene": "ENSG00000143614",
+    "symbol": "GATAD2B",
+    "file": "rna_brain_region_hpa.tsv.zip",
+    "regions": 11,
+    "url": "https://www.proteinatlas.org/download/tsv/rna_brain_region_hpa.tsv.zip",
+    "source_gene": "ENSG00000143614",
+    "source_symbol": "GATAD2B",
+    "source_gene_namespace": "human_ensembl",
+    "sha256": "a6cd5e1423085c56f673ee4771f5dbca9a0ef4ecb257d7efa3f06b7887b4340d"
+  },
+  {
+    "id": "human_gtex",
+    "species": "Homo sapiens",
+    "gene": "ENSG00000143614",
+    "symbol": "GATAD2B",
+    "file": "rna_brain_gtex.tsv.zip",
+    "regions": 10,
+    "url": "https://www.proteinatlas.org/download/tsv/rna_brain_gtex.tsv.zip",
+    "source_gene": "ENSG00000143614",
+    "source_symbol": "GATAD2B",
+    "source_gene_namespace": "human_ensembl",
+    "sha256": "96fa2ff65a490e7ba57276c02d3d5e83b9e572c590254b5bde5e8f86991e93b7"
+  },
+  {
+    "id": "mouse_hpa",
+    "species": "Mus musculus",
+    "gene": "ENSMUSG00000042390",
+    "symbol": "Gatad2b",
+    "file": "rna_mouse_brain_hpa.tsv.zip",
+    "regions": 12,
+    "url": "https://www.proteinatlas.org/download/tsv/rna_mouse_brain_hpa.tsv.zip",
+    "source_gene": "ENSG00000143614",
+    "source_symbol": "GATAD2B",
+    "source_gene_namespace": "human_ensembl_hpa_ortholog_key",
+    "sha256": "ffd8596a056994c35a8d96514535218fc2adb0adb770356159d599687228a467"
+  }
+]
