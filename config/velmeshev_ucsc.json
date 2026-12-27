@@ -1,0 +1,23 @@
+{
+  "dataset": "pre-postnatal-cortex/all/rna",
+  "doi": "10.1126/science.adf0834",
+  "source_url": "https://cells.ucsc.edu/pre-postnatal-cortex/all/rna/",
+  "directory": "data/raw/ucsc/velmeshev2023/pre-postnatal-cortex/all/rna",
+  "source_manifest": "results/step03cr3/20261226T110123802961Z/source_manifest.json",
+  "genes": 20116,
+  "nuclei": 709372,
+  "entries": 1332019322,
+  "target_symbol": "GATAD2B",
+  "target_ensembl": "ENSG00000143614",
+  "target_row_1based": 1210,
+  "panel": ["GATAD2B", "GATAD2A", "CHD3", "CHD4", "MBD2", "MBD3", "HDAC1", "HDAC2", "MTA1", "MTA2", "MTA3", "RBBP4", "RBBP7"],
+  "files": {
+    "dataset.json": [34629, "088df7b608473ae968d8319f327c63d6947b305a1930c625f2c0ada2d7cb64a5"],
+    "desc.json": [688, "09d8f51ebad83f85182dc33f7166687bffa0ea4f269e2da444192d668541338f"],
+    "features.tsv.gz": [67556, "7af3c58be004af714dc3a32e7d25776060c0ad214b9a5b0c55ed444e2edf4a04"],
+    "exprMatrix.json": [607160, "9f96186b05fc15c511558920857ca1cd6c52da1faf28501197e0e8b5414cdedc"],
+    "barcodes.tsv.gz": [3625808, "33f9aef1eba7364e0211249408266f2841402aadccb8ab1ecb05d1e606898547"],
+    "meta.tsv": [83775768, "dae25e8fd27c327707eae88a7d4c4aae54d704cd3a8ee13d07c356e89978c18b"],
+    "matrix.mtx.gz": [4037988167, "9171a0b3d90a08b4e0f34a3e7bdbeb0a6ce8649e6ba2704d6a3f56764b5cfae7"]
+  }
+}
