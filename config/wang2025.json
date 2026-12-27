@@ -1,0 +1,35 @@
+{
+  "publication": {
+    "title": "Molecular and cellular dynamics of the developing human neocortex",
+    "year": 2025,
+    "doi": "10.1038/s41586-024-08351-7"
+  },
+  "collection_id": "ad2149fc-19c5-41de-8cfe-44710fbada73",
+  "dataset_id": "aa369999-a034-4ad9-b459-8a93c86ea77b",
+  "dataset_version_id": "a4310202-4dc8-4e1b-a96d-d9675f5b14d1",
+  "asset": {
+    "url": "https://datasets.cellxgene.cziscience.com/a4310202-4dc8-4e1b-a96d-d9675f5b14d1.h5ad",
+    "bytes": 2782116565,
+    "sha256": "6d7b039bf95853abf022b2672d118dd39f111825ac35228acf0e1c2bdd36f970"
+  },
+  "expected": {
+    "nuclei": 232328,
+    "donors": 27,
+    "samples": 38,
+    "genes": 35477,
+    "raw_stored_entries": 624429393
+  },
+  "expression": {
+    "matrix": "raw/X",
+    "unit": "distributed integer counts",
+    "uncorrected_umi_origin_certified": false
+  },
+  "analysis": {
+    "biological_replicate": "donor",
+    "primary_min_nuclei": 50,
+    "sensitivity_min_nuclei": [10, 30, 50, 100],
+    "bootstrap_draws": 20000,
+    "seed": 20261227
+  },
+  "freeze_manifest_sha256": "58e6ebe72ae20acfa36e3a27f458a5900ea0cdb4e26403f84a75cd6b34b45814"
+}
