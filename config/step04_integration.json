@@ -1,0 +1,57 @@
+{
+  "role": "Historical integration provenance",
+  "git_parent": "e77a71c7777f0c466c328c4d5e407f272b0c41ad",
+  "stages": {
+    "step04a2": {
+      "run": "20261228T004258240654Z",
+      "status": "STEP04A2_CROSS_ATLAS_DESCRIPTIVE_PASS",
+      "script": "step04a2_cross_atlas_development.py",
+      "script_sha256": "618e8a0b1d3c9c56e3ff4f9db962b50eb2f47e04924714e16b83682e6d03e109",
+      "anchor": "primary_developmental_contrasts.tsv",
+      "anchor_sha256": "6be48214e0f27ee62fe6d2a552017ac1e2b75ae860a2a0abf97e0cd9b4665ed5"
+    },
+    "step04b1": {
+      "run": "20261228T005632637031Z",
+      "status": "STEP04B1_PASS_WITH_COVERAGE_HOLDS",
+      "script": "step04b1_paired_neuronal_development.py",
+      "script_sha256": "306ca335c1e3195cf7a3b1136dab50d7599fe542ce1656269702b6d5d3ffb544",
+      "anchor": "primary_neuronal_contrasts.tsv",
+      "anchor_sha256": "0f0f9813e21470bb8cca826c13bae1dd8193537be4f999a7b5295232c464f043"
+    },
+    "step04c1": {
+      "run": "20261228T010059283392Z",
+      "status": "STEP04C1_PASS_WITH_COVERAGE_HOLDS",
+      "script": "step04c1_nurd_development.py",
+      "script_sha256": "ea48e0cbeb216f706c3f72f84b7226677a01951473c5e58778bc2c71e2a3362d",
+      "anchor": "primary_paired_neuronal_BA.tsv",
+      "anchor_sha256": "8baf8361c53f524e0e980be5a6ce7c14b7a942da6b7485a63c4780d991a67491"
+    },
+    "step04c2": {
+      "run": "20261228T010400364595Z",
+      "status": "STEP04C2_RATIO_DECOMPOSITION_PASS",
+      "script": "step04c2_nurd_ratio_decomposition.py",
+      "script_sha256": "f4a9268062865b49339bc8f6db6fbb8c69af7f7f1de16a4a333e5d6c6e777ff1",
+      "anchor": "primary_BA_paired_decomposition.tsv",
+      "anchor_sha256": "67e5509d0f578cdcd96c130749b0cc06a25dd467ae2e5635b6dc82db365464ed"
+    },
+    "step04d1": {
+      "run": "20261228T010640177335Z",
+      "status": "STEP04D1_ROBUSTNESS_EVALUATION_COMPLETE",
+      "script": "step04d1_final_robustness.py",
+      "script_sha256": "0229378cdd905b743a8af910cff6487e78a42a0b9b0e5562f32cdcbbc6a25b22",
+      "anchor": "primary_claim_inventory.tsv",
+      "anchor_sha256": "9aabe99835d91896bd76de7a9b9168308f21af37206bb8a6bc9e306b166440f4"
+    }
+  },
+  "primary_minimum_nuclei": 50,
+  "sensitivity_minimum_nuclei": [
+    10,
+    30,
+    50,
+    100
+  ],
+  "primary_claim_rows": 26,
+  "coverage_holds": 3,
+  "pooled_cross_study_estimate": false,
+  "causal_inference": false
+}
