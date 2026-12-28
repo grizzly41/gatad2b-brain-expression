@@ -1,0 +1,47 @@
+{
+  "dataset": "Zhu et al. 2023",
+  "publication_doi": "10.1126/sciadv.adg3754",
+  "geo_accession": "GSE204683",
+  "zenodo_record": "7703253",
+  "cellxgene_dataset_version": "6de7295c-997f-4658-8e34-ce705b4470c4",
+  "target_gene": {
+    "symbol": "GATAD2B",
+    "ensembl": "ENSG00000143614"
+  },
+  "sources": {
+    "geo_matrix": {
+      "path": "data/raw/geo/GSE204683/GSE204683_count_matrix.RDS.gz",
+      "sha256": "48b313be5330fce66a68c5f76a655e4fc71505048d9010fd2bd8ce519bd67d13"
+    },
+    "geo_metadata": {
+      "path": "data/raw/geo/GSE204683/GSE204683_barcodes.tsv.gz",
+      "sha256": "544f3ed421afabf1d16689623033ead67111cebf525ac8f8e8f084f5f8a1cdde"
+    },
+    "cellxgene": {
+      "path": "data/raw/cellxgene/zhu2023_6de7295c.h5ad",
+      "sha256": "f6c0b8925be85b337966ae475f6e1a82dcd06fbf55133c0b458b45ea4410fb1f",
+      "bytes": 394513295
+    }
+  },
+  "expected": {
+    "nuclei": 45549,
+    "donors": 12,
+    "panel_genes": 13,
+    "geo_features": 30201,
+    "geo_stored_entries": 85986944,
+    "cellxgene_features": 29382,
+    "cellxgene_stored_entries": 85516976,
+    "gatad2b_positive_nuclei": 18103,
+    "gatad2b_distributed_count_sum": 30748,
+    "fine_aggregation_rows": 2106,
+    "broad_aggregation_rows": 312,
+    "descriptive_contrast_rows": 2730,
+    "primary_contrast_rows": 11,
+    "deletion_scenarios": 37674
+  },
+  "primary_minimum_nuclei": 50,
+  "sensitivity_minimum_nuclei": [10, 30, 50, 100],
+  "count_semantics": "Distributed integer expression counts; original uncorrected UMI not established",
+  "statistical_inference": "NOT_PERFORMED",
+  "configuration_role": "Provenance documentation; historical replay scripts retain their pinned paths"
+}
